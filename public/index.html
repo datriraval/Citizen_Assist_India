@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#14294D">
+<meta name="description" content="Find government schemes you qualify for, verify your documents and understand your legal rights.">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<title>Citizen Assist India</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="bg-wash"></div>
+<div id="intro" aria-hidden="true"><div class="intro-glow"></div><div class="intro-ring"></div><div class="intro-ring r2"></div><img id="introLogo" src="logo.png" alt="" width="150" height="150"><span class="intro-skip">tap to skip</span></div>
+<header class="site-nav" id="siteNav">
+  <div class="nav-inner">
+    <button class="brand" data-a="go" data-p="landing" aria-label="Citizen Assist India">
+      <img src="logo.png" alt="" width="40" height="40">
+      <span class="wordmark"><strong>Citizen Assist</strong><span id="brandSub">India</span></span>
+    </button>
+    <div class="nav-menu-wrap">
+      <button class="menu-btn" id="menuBtn" data-a="menu" aria-haspopup="true" aria-expanded="false">
+        <span class="bars"><span></span><span></span><span></span></span><span id="menuLabel">Menu</span>
+      </button>
+      <div class="nav-menu-panel" id="navMenuPanel" role="menu"></div>
+    </div>
+    <div class="live-badge" title="IST"><span class="live-dot"></span><span class="nav-clock" id="navClock">--:--:--</span></div>
+    <span style="flex:1"></span>
+    <div class="lang-switch">
+      <button class="lang-btn" id="langBtn" data-a="langPanel" aria-label="Language">🌐 <span id="langBtnLabel">EN</span></button>
+      <div class="lang-panel" id="langPanel">
+        <button class="lang-opt" data-a="lang" data-lang="en">English <span>EN</span></button>
+        <button class="lang-opt" data-a="lang" data-lang="hi">हिन्दी <span>HI</span></button>
+        <button class="lang-opt" data-a="lang" data-lang="gu">ગુજરાતી <span>GU</span></button>
+      </div>
+    </div>
+    <div class="nav-auth" id="navAuthArea"></div>
+  </div>
+</header>
+<div class="menu-backdrop" id="menuBackdrop" data-a="menu"></div>
+<main id="view"></main>
+<footer>
+  <div class="shell footer-inner">
+    <div style="display:flex;align-items:center;gap:10px"><img src="logo.png" alt="" width="26" height="26"><span class="muted mb-0" id="footLine"></span></div>
+    <span class="muted mb-0" id="footNote"></span>
+  </div>
+</footer>
+<script src="i18n.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

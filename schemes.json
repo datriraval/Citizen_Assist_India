@@ -1,0 +1,883 @@
+{
+ "updated": "2026-10-04",
+ "schemes": [
+  {
+   "id": "pm-kisan",
+   "name": "PM Kisan Samman Nidhi",
+   "ministry": "Ministry of Agriculture & Farmers Welfare",
+   "level": "central",
+   "category": "Agriculture",
+   "status": "ongoing",
+   "launched": "2019-02-24",
+   "note": "Cabinet approved continuation till 2030-31 on 31 Jul 2026.",
+   "description": "Income support of ₹6,000 a year, paid in three instalments of ₹2,000 directly to the bank account of landholding farmer families.",
+   "benefits": [
+    "₹6,000 per year via DBT in 3 instalments",
+    "No middlemen – money goes straight to your Aadhaar-linked bank account"
+   ],
+   "eligibility": [
+    "Landholding farmer family",
+    "Indian citizen",
+    "Institutional landholders, income-tax payers and serving/retired higher-income government employees are excluded"
+   ],
+   "documents": [
+    "aadhaar",
+    "land",
+    "bank"
+   ],
+   "apply": [
+    "Open the PM-KISAN portal and choose 'New Farmer Registration'",
+    "Enter Aadhaar and state, fill land details",
+    "Complete eKYC (OTP or biometric at CSC)",
+    "Track status under 'Know your status'"
+   ],
+   "link": "https://pmkisan.gov.in",
+   "helpline": "155261 / 011-24300606"
+  },
+  {
+   "id": "nsp",
+   "name": "National Scholarship Portal (NSP)",
+   "ministry": "Ministry of Education",
+   "level": "central",
+   "category": "Education",
+   "status": "ongoing",
+   "launched": "2015-01-01",
+   "description": "One window for central and state scholarships – pre-matric, post-matric, merit-cum-means and more – with online application and DBT.",
+   "benefits": [
+    "Tuition and maintenance support depending on the scholarship",
+    "Paid directly to the student's bank account"
+   ],
+   "eligibility": [
+    "Student enrolled in a recognised institution",
+    "Family income under the limit of the chosen scholarship",
+    "Minimum marks in previous class as per scheme"
+   ],
+   "documents": [
+    "aadhaar",
+    "income",
+    "marksheet",
+    "bank",
+    "photo"
+   ],
+   "apply": [
+    "Register on scholarships.gov.in (One Time Registration)",
+    "Log in and pick the scholarship you qualify for",
+    "Upload documents and submit",
+    "Get it verified by your institute"
+   ],
+   "link": "https://scholarships.gov.in",
+   "helpline": "0120-6619540"
+  },
+  {
+   "id": "pmjay",
+   "name": "Ayushman Bharat – PM-JAY",
+   "ministry": "National Health Authority",
+   "level": "central",
+   "category": "Health",
+   "status": "ongoing",
+   "launched": "2018-09-23",
+   "description": "Health cover of ₹5 lakh per family per year for hospital care at empanelled hospitals; Ayushman Vay Vandana extends cover to citizens 70+.",
+   "benefits": [
+    "₹5 lakh per family per year, cashless",
+    "Covers pre-existing conditions from day one"
+   ],
+   "eligibility": [
+    "Family listed in SECC deprivation database or covered occupational categories",
+    "Citizens aged 70+ under Vay Vandana (regardless of income)"
+   ],
+   "documents": [
+    "aadhaar",
+    "ration"
+   ],
+   "apply": [
+    "Check eligibility at mera.pmjay.gov.in with mobile number",
+    "Visit an Ayushman Mitra at an empanelled hospital or CSC",
+    "Complete eKYC and collect Ayushman card"
+   ],
+   "link": "https://pmjay.gov.in",
+   "helpline": "14555"
+  },
+  {
+   "id": "pmay-g",
+   "name": "PM Awas Yojana – Gramin",
+   "ministry": "Ministry of Rural Development",
+   "level": "central",
+   "category": "Housing",
+   "status": "ongoing",
+   "launched": "2016-04-01",
+   "description": "Financial assistance to build a pucca house for eligible rural families without proper housing.",
+   "benefits": [
+    "Assistance for house construction",
+    "Additional support for toilet (SBM) and 90/95 days of MGNREGA wages"
+   ],
+   "eligibility": [
+    "Houseless or living in kutcha/dilapidated house",
+    "Selected through SECC/Awaas+ survey and Gram Sabha"
+   ],
+   "documents": [
+    "aadhaar",
+    "bank",
+    "domicile",
+    "ration"
+   ],
+   "apply": [
+    "Get your name checked in the Awaas+ list at Gram Panchayat",
+    "Provide Aadhaar-seeded bank account",
+    "Geo-tagged construction stages release instalments"
+   ],
+   "link": "https://pmayg.nic.in",
+   "helpline": "1800-11-6446"
+  },
+  {
+   "id": "pmay-u",
+   "name": "PM Awas Yojana – Urban 2.0",
+   "ministry": "Ministry of Housing & Urban Affairs",
+   "level": "central",
+   "category": "Housing",
+   "status": "ongoing",
+   "launched": "2024-09-01",
+   "description": "Housing assistance for urban EWS, LIG and MIG families through beneficiary-led construction, affordable housing and interest subsidy.",
+   "benefits": [
+    "Central assistance for house construction/purchase",
+    "Interest subsidy on home loans for eligible income groups"
+   ],
+   "eligibility": [
+    "Urban family with no pucca house in the country",
+    "Annual household income within EWS/LIG/MIG limits"
+   ],
+   "documents": [
+    "aadhaar",
+    "income",
+    "bank",
+    "domicile"
+   ],
+   "apply": [
+    "Apply through the PMAY-Urban 2.0 portal or your Urban Local Body",
+    "Upload income and identity documents",
+    "Track application on the portal"
+   ],
+   "link": "https://pmaymis.gov.in",
+   "helpline": "1800-11-3377"
+  },
+  {
+   "id": "pmuy",
+   "name": "PM Ujjwala Yojana",
+   "ministry": "Ministry of Petroleum & Natural Gas",
+   "level": "central",
+   "category": "Women & Child",
+   "status": "ongoing",
+   "launched": "2016-05-01",
+   "note": "₹300/cylinder subsidy continued for FY 2026-27 (capped at 9 refills a year).",
+   "description": "Free LPG connection for women of poor households, plus targeted subsidy on refills.",
+   "benefits": [
+    "Deposit-free LPG connection",
+    "₹300 subsidy per refill (up to 9 a year) via DBT"
+   ],
+   "eligibility": [
+    "Adult woman from a poor household",
+    "No existing LPG connection in the household"
+   ],
+   "documents": [
+    "aadhaar",
+    "ration",
+    "bank"
+   ],
+   "apply": [
+    "Fill the Ujjwala KYC form at a nearby LPG distributor or on pmuy.gov.in",
+    "Submit ID, ration card and bank details",
+    "Connection is issued after verification"
+   ],
+   "link": "https://www.pmuy.gov.in",
+   "helpline": "1906"
+  },
+  {
+   "id": "ssy",
+   "name": "Sukanya Samriddhi Yojana",
+   "ministry": "Ministry of Finance",
+   "level": "central",
+   "category": "Women & Child",
+   "status": "ongoing",
+   "launched": "2015-01-22",
+   "description": "Small-savings scheme for the girl child with attractive tax-free interest, opened at any post office or authorised bank.",
+   "benefits": [
+    "Deposit from ₹250 up to ₹1.5 lakh a year",
+    "Tax benefits on deposit, interest and maturity"
+   ],
+   "eligibility": [
+    "Girl child below 10 years",
+    "One account per girl child, opened by parent/guardian"
+   ],
+   "documents": [
+    "age_proof",
+    "aadhaar",
+    "photo"
+   ],
+   "apply": [
+    "Visit a post office or authorised bank",
+    "Fill the account opening form with the girl's birth certificate",
+    "Make the initial deposit"
+   ],
+   "link": "https://www.indiapost.gov.in",
+   "helpline": "1800-266-6868"
+  },
+  {
+   "id": "apy",
+   "name": "Atal Pension Yojana",
+   "ministry": "Ministry of Finance (PFRDA)",
+   "level": "central",
+   "category": "Employment",
+   "status": "ongoing",
+   "launched": "2015-06-01",
+   "description": "Guaranteed monthly pension of ₹1,000–₹5,000 after age 60 for unorganised-sector workers.",
+   "benefits": [
+    "Fixed pension ₹1,000 to ₹5,000 per month after 60",
+    "Spouse and nominee get the pension after the subscriber"
+   ],
+   "eligibility": [
+    "Age 18 to 40",
+    "Savings bank account",
+    "Not an income-tax payer"
+   ],
+   "documents": [
+    "aadhaar",
+    "bank"
+   ],
+   "apply": [
+    "Visit your bank branch or use net/mobile banking",
+    "Choose the pension amount",
+    "Enable auto-debit from your account"
+   ],
+   "link": "https://www.jansuraksha.gov.in",
+   "helpline": "1800-110-001"
+  },
+  {
+   "id": "pmjjby-pmsby",
+   "name": "PM Jeevan Jyoti & Suraksha Bima Yojana",
+   "ministry": "Ministry of Finance",
+   "level": "central",
+   "category": "Health",
+   "status": "ongoing",
+   "launched": "2015-05-09",
+   "description": "Low-cost life insurance (₹2 lakh) and accident insurance (₹2 lakh) linked to your savings bank account.",
+   "benefits": [
+    "₹2 lakh life cover (PMJJBY)",
+    "₹2 lakh accidental death/disability cover (PMSBY)"
+   ],
+   "eligibility": [
+    "Age 18–50 for PMJJBY, 18–70 for PMSBY",
+    "Aadhaar-linked savings bank account"
+   ],
+   "documents": [
+    "aadhaar",
+    "bank"
+   ],
+   "apply": [
+    "Ask your bank for the enrolment form or enrol via net banking",
+    "Give consent for annual auto-debit of the premium"
+   ],
+   "link": "https://www.jansuraksha.gov.in",
+   "helpline": "1800-180-1111"
+  },
+  {
+   "id": "mudra",
+   "name": "PM Mudra Yojana",
+   "ministry": "Ministry of Finance",
+   "level": "central",
+   "category": "Employment",
+   "status": "ongoing",
+   "launched": "2015-04-08",
+   "description": "Collateral-free loans up to ₹20 lakh for non-corporate, non-farm micro and small enterprises (Shishu, Kishor, Tarun, Tarun Plus).",
+   "benefits": [
+    "Loans up to ₹20 lakh without collateral",
+    "Available from banks, NBFCs and MFIs"
+   ],
+   "eligibility": [
+    "Indian citizen with a business plan for a non-farm income-generating activity"
+   ],
+   "documents": [
+    "aadhaar",
+    "pan",
+    "bank",
+    "photo"
+   ],
+   "apply": [
+    "Prepare a short business plan",
+    "Apply at any bank/NBFC/MFI or on udyamimitra.in",
+    "Submit KYC and address proof"
+   ],
+   "link": "https://www.mudra.org.in",
+   "helpline": "1800-180-1111"
+  },
+  {
+   "id": "standup",
+   "name": "Stand-Up India",
+   "ministry": "Department of Financial Services",
+   "level": "central",
+   "category": "Employment",
+   "status": "ongoing",
+   "launched": "2016-04-05",
+   "description": "Bank loans between ₹10 lakh and ₹1 crore for SC/ST and women entrepreneurs to set up a first greenfield enterprise.",
+   "benefits": [
+    "Composite loan ₹10 lakh–₹1 crore",
+    "Handholding via Stand-Up Mitra portal"
+   ],
+   "eligibility": [
+    "SC/ST and/or woman entrepreneur, 18+",
+    "Greenfield (first-time) enterprise in manufacturing, services, trading or agri-allied"
+   ],
+   "documents": [
+    "aadhaar",
+    "pan",
+    "caste",
+    "bank"
+   ],
+   "apply": [
+    "Register on standupmitra.in",
+    "Choose a bank branch",
+    "Submit project report and KYC"
+   ],
+   "link": "https://www.standupmitra.in",
+   "helpline": "1800-180-1111"
+  },
+  {
+   "id": "svanidhi",
+   "name": "PM SVANidhi 2.0",
+   "ministry": "Ministry of Housing & Urban Affairs",
+   "level": "central",
+   "category": "Employment",
+   "status": "ongoing",
+   "launched": "2020-06-01",
+   "note": "Restructured version runs till 31 March 2030.",
+   "description": "Working-capital loans for street vendors with incentives for digital payments and repayment.",
+   "benefits": [
+    "Collateral-free working-capital loan",
+    "Interest subsidy and cashback for digital transactions"
+   ],
+   "eligibility": [
+    "Street vendor with certificate of vending / letter of recommendation from Urban Local Body"
+   ],
+   "documents": [
+    "aadhaar",
+    "vending",
+    "bank"
+   ],
+   "apply": [
+    "Apply on the PM SVANidhi portal with mobile-linked Aadhaar",
+    "Upload vending certificate/LoR",
+    "Bank sanctions the loan"
+   ],
+   "link": "https://pmsvanidhi.mohua.gov.in",
+   "helpline": "1800-11-1979"
+  },
+  {
+   "id": "vishwakarma",
+   "name": "PM Vishwakarma",
+   "ministry": "Ministry of MSME",
+   "level": "central",
+   "category": "Employment",
+   "status": "ongoing",
+   "launched": "2023-09-17",
+   "description": "Recognition, skill training, toolkit incentive and collateral-free credit for artisans and craftspeople in traditional trades.",
+   "benefits": [
+    "PM Vishwakarma certificate and ID card",
+    "Toolkit incentive of ₹15,000",
+    "Training stipend and low-interest credit"
+   ],
+   "eligibility": [
+    "Artisan/craftsperson working with hands and tools in one of the listed trades",
+    "Age 18+, not in government service"
+   ],
+   "documents": [
+    "aadhaar",
+    "bank",
+    "photo"
+   ],
+   "apply": [
+    "Register at a Common Service Centre or on pmvishwakarma.gov.in",
+    "Complete Aadhaar eKYC and biometric",
+    "Verification by Gram Panchayat/ULB and District committee"
+   ],
+   "link": "https://pmvishwakarma.gov.in",
+   "helpline": "18002677777"
+  },
+  {
+   "id": "pmfby",
+   "name": "PM Fasal Bima Yojana",
+   "ministry": "Ministry of Agriculture & Farmers Welfare",
+   "level": "central",
+   "category": "Agriculture",
+   "status": "ongoing",
+   "launched": "2016-01-13",
+   "description": "Crop insurance against loss from natural calamities, pests and disease at low farmer premium.",
+   "benefits": [
+    "Low fixed premium (1.5–5%) paid by farmer",
+    "Claims paid to bank account after loss assessment"
+   ],
+   "eligibility": [
+    "Farmers growing notified crops in notified areas (owners and tenant farmers)"
+   ],
+   "documents": [
+    "aadhaar",
+    "land",
+    "bank"
+   ],
+   "apply": [
+    "Enrol through bank, CSC or pmfby.gov.in before the cut-off date of the season",
+    "Report crop loss within 72 hours via 14447 or the Crop Insurance app"
+   ],
+   "link": "https://pmfby.gov.in",
+   "helpline": "14447"
+  },
+  {
+   "id": "surya-ghar",
+   "name": "PM Surya Ghar: Muft Bijli Yojana",
+   "ministry": "Ministry of New & Renewable Energy",
+   "level": "central",
+   "category": "Housing",
+   "status": "ongoing",
+   "launched": "2024-02-13",
+   "description": "Rooftop solar subsidy for households, targeting up to 300 units of free electricity a month.",
+   "benefits": [
+    "Central subsidy up to ₹78,000 for rooftop solar",
+    "Lower electricity bills"
+   ],
+   "eligibility": [
+    "Household owning a house with a suitable roof and a valid electricity connection"
+   ],
+   "documents": [
+    "aadhaar",
+    "elec_bill",
+    "bank"
+   ],
+   "apply": [
+    "Register on pmsuryaghar.gov.in with your electricity consumer number",
+    "Apply for feasibility approval from your DISCOM",
+    "Install via a registered vendor and claim subsidy"
+   ],
+   "link": "https://pmsuryaghar.gov.in",
+   "helpline": "1800-11-3333"
+  },
+  {
+   "id": "mgnrega",
+   "name": "MGNREGA",
+   "ministry": "Ministry of Rural Development",
+   "level": "central",
+   "category": "Employment",
+   "status": "ongoing",
+   "launched": "2005-09-07",
+   "description": "Legal guarantee of up to 100 days of wage employment per year to rural households willing to do unskilled manual work.",
+   "benefits": [
+    "Up to 100 days of guaranteed work per household",
+    "Wages paid to bank account"
+   ],
+   "eligibility": [
+    "Adult member of a rural household willing to do unskilled manual work"
+   ],
+   "documents": [
+    "aadhaar",
+    "bank",
+    "photo",
+    "domicile"
+   ],
+   "apply": [
+    "Apply for a Job Card at your Gram Panchayat",
+    "Submit a written work demand",
+    "Work must be given within 15 days"
+   ],
+   "link": "https://nrega.nic.in",
+   "helpline": "1800-111-555"
+  },
+  {
+   "id": "pmjdy",
+   "name": "PM Jan Dhan Yojana",
+   "ministry": "Ministry of Finance",
+   "level": "central",
+   "category": "Employment",
+   "status": "ongoing",
+   "launched": "2014-08-28",
+   "description": "Zero-balance bank account with RuPay debit card, accident insurance and overdraft facility.",
+   "benefits": [
+    "Zero-balance savings account",
+    "RuPay card with accident cover",
+    "Overdraft facility"
+   ],
+   "eligibility": [
+    "Any Indian citizen without a bank account, 10 years or older"
+   ],
+   "documents": [
+    "aadhaar",
+    "photo"
+   ],
+   "apply": [
+    "Walk into any bank branch or Bank Mitra",
+    "Fill the account opening form with Aadhaar"
+   ],
+   "link": "https://pmjdy.gov.in",
+   "helpline": "1800-11-0001"
+  },
+  {
+   "id": "pmkvy",
+   "name": "Skill India – PM Kaushal Vikas Yojana",
+   "ministry": "Ministry of Skill Development",
+   "level": "central",
+   "category": "Employment",
+   "status": "ongoing",
+   "launched": "2015-07-15",
+   "description": "Free short-term skill training with certification, and placement support.",
+   "benefits": [
+    "Free training and government-recognised certificate",
+    "Placement assistance"
+   ],
+   "eligibility": [
+    "Indian citizen of eligible age for the chosen course"
+   ],
+   "documents": [
+    "aadhaar",
+    "marksheet",
+    "bank"
+   ],
+   "apply": [
+    "Register on Skill India Digital",
+    "Choose a course and nearby training centre",
+    "Enrol and complete assessment"
+   ],
+   "link": "https://www.skillindiadigital.gov.in",
+   "helpline": "1800-123-9626"
+  },
+  {
+   "id": "udid",
+   "name": "UDID – Swavlamban Card for Persons with Disabilities",
+   "ministry": "Dept. of Empowerment of Persons with Disabilities",
+   "level": "central",
+   "category": "Disability",
+   "status": "ongoing",
+   "launched": "2016-01-01",
+   "description": "Single national ID and disability certificate accepted for all disability benefits.",
+   "benefits": [
+    "Unique Disability ID valid across India",
+    "Easier access to disability schemes and concessions"
+   ],
+   "eligibility": [
+    "Person with a benchmark disability as per RPwD Act, 2016"
+   ],
+   "documents": [
+    "aadhaar",
+    "photo",
+    "disability",
+    "domicile"
+   ],
+   "apply": [
+    "Apply on swavlambancard.gov.in",
+    "Upload documents",
+    "Attend medical assessment if asked"
+   ],
+   "link": "https://www.swavlambancard.gov.in",
+   "helpline": "1800-572-6161"
+  },
+  {
+   "id": "nsap",
+   "name": "Indira Gandhi National Old Age Pension (NSAP)",
+   "ministry": "Ministry of Rural Development",
+   "level": "central",
+   "category": "Welfare",
+   "status": "ongoing",
+   "launched": "1995-08-15",
+   "description": "Monthly pension for elderly people from below-poverty-line households.",
+   "benefits": [
+    "Monthly central pension plus state top-up"
+   ],
+   "eligibility": [
+    "Age 60+ (higher amount at 80+)",
+    "Belonging to a BPL household"
+   ],
+   "documents": [
+    "aadhaar",
+    "age_proof",
+    "ration",
+    "bank"
+   ],
+   "apply": [
+    "Apply at Gram Panchayat / ward office / Mamlatdar office",
+    "Submit age and BPL proof"
+   ],
+   "link": "https://nsap.nic.in",
+   "helpline": "011-23386044"
+  },
+  {
+   "id": "mysy",
+   "name": "Mukhyamantri Yuva Swavalamban Yojana (MYSY)",
+   "ministry": "Education Dept., Gujarat",
+   "level": "gujarat",
+   "category": "Education",
+   "status": "ongoing",
+   "launched": "2017-01-01",
+   "description": "Tuition-fee assistance and hostel/food support for meritorious Gujarat students in higher education.",
+   "benefits": [
+    "Tuition fee assistance",
+    "Hostel and food assistance for eligible students"
+   ],
+   "eligibility": [
+    "Gujarat resident student with good Class 12 result",
+    "Family income within the scheme ceiling (check portal)"
+   ],
+   "documents": [
+    "aadhaar",
+    "income",
+    "marksheet",
+    "domicile",
+    "bank"
+   ],
+   "apply": [
+    "Apply on mysy.guj.nic.in during the admission cycle",
+    "Upload documents",
+    "Print the application and submit to institute"
+   ],
+   "link": "https://mysy.guj.nic.in",
+   "helpline": "Refer to portal"
+  },
+  {
+   "id": "digital-gujarat",
+   "name": "Digital Gujarat Scholarships (SC / ST / SEBC / Minority)",
+   "ministry": "Social Justice & Empowerment / Tribal Dept., Gujarat",
+   "level": "gujarat",
+   "category": "Education",
+   "status": "ongoing",
+   "launched": "2010-01-01",
+   "description": "State scholarship portal for post-matric and other scholarships for eligible categories.",
+   "benefits": [
+    "Fee and maintenance assistance as per scholarship"
+   ],
+   "eligibility": [
+    "Gujarat resident student in a recognised institute",
+    "Belongs to the relevant category and within income ceiling"
+   ],
+   "documents": [
+    "aadhaar",
+    "caste",
+    "income",
+    "marksheet",
+    "domicile",
+    "bank"
+   ],
+   "apply": [
+    "Register on digitalgujarat.gov.in",
+    "Select the scholarship and fill the form",
+    "Upload documents and submit to institute"
+   ],
+   "link": "https://www.digitalgujarat.gov.in",
+   "helpline": "Refer to portal"
+  },
+  {
+   "id": "ikhedut",
+   "name": "i-Khedut Portal Schemes",
+   "ministry": "Agriculture Dept., Gujarat",
+   "level": "gujarat",
+   "category": "Agriculture",
+   "status": "ongoing",
+   "launched": "2010-01-01",
+   "description": "Single online window for Gujarat farmer schemes: equipment subsidies, drip irrigation, horticulture and more.",
+   "benefits": [
+    "Subsidy on farm equipment, irrigation and inputs"
+   ],
+   "eligibility": [
+    "Gujarat farmer with 7/12 and 8-A land records"
+   ],
+   "documents": [
+    "aadhaar",
+    "land",
+    "bank",
+    "ration"
+   ],
+   "apply": [
+    "Register on ikhedut.gujarat.gov.in",
+    "Choose the scheme and apply during the open window",
+    "Print and submit to the taluka office if asked"
+   ],
+   "link": "https://ikhedut.gujarat.gov.in",
+   "helpline": "Refer to portal"
+  },
+  {
+   "id": "ma-yojana",
+   "name": "Mukhyamantri Amrutam (MA) Yojana",
+   "ministry": "Health & Family Welfare Dept., Gujarat",
+   "level": "gujarat",
+   "category": "Health",
+   "status": "ongoing",
+   "launched": "2012-01-01",
+   "description": "Cashless treatment for serious illnesses for low-income Gujarat families, integrated with PM-JAY.",
+   "benefits": [
+    "Cashless treatment at empanelled hospitals"
+   ],
+   "eligibility": [
+    "Gujarat family within income ceiling with valid MA card"
+   ],
+   "documents": [
+    "aadhaar",
+    "income",
+    "ration",
+    "domicile"
+   ],
+   "apply": [
+    "Apply at the taluka/district e-Dhara or Ayushman kiosk",
+    "Submit income certificate and ration card"
+   ],
+   "link": "https://www.gujaratindia.gov.in",
+   "helpline": "104"
+  },
+  {
+   "id": "vahli-dikri",
+   "name": "Vahli Dikri Yojana",
+   "ministry": "Women & Child Development, Gujarat",
+   "level": "gujarat",
+   "category": "Women & Child",
+   "status": "ongoing",
+   "launched": "2019-08-02",
+   "description": "Staged financial assistance for girl children born to eligible Gujarat families.",
+   "benefits": [
+    "Assistance released in stages at school entry, Class 9 and at 18 years"
+   ],
+   "eligibility": [
+    "Girl child born in Gujarat (within limits on number of daughters)",
+    "Family income within the scheme ceiling"
+   ],
+   "documents": [
+    "age_proof",
+    "aadhaar",
+    "income",
+    "domicile"
+   ],
+   "apply": [
+    "Apply through the Anganwadi / Mamlatdar office or Digital Gujarat",
+    "Submit birth certificate and income certificate"
+   ],
+   "link": "https://wcd.gujarat.gov.in",
+   "helpline": "181"
+  },
+  {
+   "id": "namo-lakshmi",
+   "name": "Namo Lakshmi Yojana",
+   "ministry": "Education Dept., Gujarat",
+   "level": "gujarat",
+   "category": "Education",
+   "status": "ongoing",
+   "launched": "2024-01-01",
+   "description": "Financial assistance to girl students in Classes 9 to 12 of government and aided schools to reduce drop-outs.",
+   "benefits": [
+    "Direct assistance to girl students over four years"
+   ],
+   "eligibility": [
+    "Girl student studying in Class 9–12 in eligible Gujarat school"
+   ],
+   "documents": [
+    "aadhaar",
+    "marksheet",
+    "bank",
+    "domicile"
+   ],
+   "apply": [
+    "Apply through your school, which uploads details on the state portal"
+   ],
+   "link": "https://www.gujaratindia.gov.in",
+   "helpline": "Refer to school"
+  },
+  {
+   "id": "pm-ssy",
+   "name": "PM Surya Sarovar Yojana",
+   "ministry": "Ministry of New & Renewable Energy",
+   "level": "central",
+   "category": "Energy",
+   "status": "upcoming",
+   "launched": "2026-07-31",
+   "startsOn": "FY 2026-27 to 2030-31",
+   "description": "Cabinet-approved scheme (₹5,070 crore) for 5,000 MW of floating solar projects with energy storage on reservoirs and water bodies. Aimed at developers and states; citizens benefit through clean power and jobs.",
+   "benefits": [
+    "16,000–17,000 jobs expected",
+    "Clean power from reservoirs without using land"
+   ],
+   "eligibility": [
+    "Project developers and states/utilities – not an individual-benefit scheme"
+   ],
+   "documents": [],
+   "apply": [
+    "Guidelines and bidding to be notified by MNRE"
+   ],
+   "link": "https://www.pib.gov.in",
+   "helpline": ""
+  },
+  {
+   "id": "gobardhan",
+   "name": "GOBARdhan – National Compressed Biogas Scheme",
+   "ministry": "Jal Shakti / Petroleum & Natural Gas",
+   "level": "central",
+   "category": "Agriculture",
+   "status": "upcoming",
+   "launched": "2026-08-06",
+   "startsOn": "FY 2026-27 to 2035-36",
+   "description": "₹23,731 crore unified scheme to grow compressed biogas from farm and municipal waste – assured offtake, stable price and capital assistance – creating rural income and clean energy.",
+   "benefits": [
+    "New market for farm residue and cattle dung",
+    "Rural jobs and entrepreneurship in CBG plants"
+   ],
+   "eligibility": [
+    "Farmers' groups, entrepreneurs and plant developers – details awaited in operational guidelines"
+   ],
+   "documents": [],
+   "apply": [
+    "Operational guidelines awaited – watch the official announcement"
+   ],
+   "link": "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-gobardhan-indias-national-unified-scheme-for-compressed-biogas-with-an-outlay-of-rs-23731-crore/",
+   "helpline": ""
+  },
+  {
+   "id": "khelo-india",
+   "name": "Khelo India (Revamped)",
+   "ministry": "Ministry of Youth Affairs & Sports",
+   "level": "central",
+   "category": "Education",
+   "status": "upcoming",
+   "launched": "2026-07-31",
+   "startsOn": "Revamped scheme approved with ₹36,441 crore",
+   "description": "Revamped sports scheme with enhanced support to National Sports Federations, talent identification and athlete development.",
+   "benefits": [
+    "Grassroots talent identification",
+    "Support for athletes, coaches and sports infrastructure"
+   ],
+   "eligibility": [
+    "Athletes and institutions as per revised guidelines – awaited"
+   ],
+   "documents": [],
+   "apply": [
+    "Revised guidelines to be announced by the Ministry"
+   ],
+   "link": "https://kheloindia.gov.in",
+   "helpline": ""
+  },
+  {
+   "id": "pm-dhan-dhaanya",
+   "name": "PM Dhan-Dhaanya Krishi Yojana",
+   "ministry": "Ministry of Agriculture & Farmers Welfare",
+   "level": "central",
+   "category": "Agriculture",
+   "status": "new",
+   "launched": "2025-10-11",
+   "description": "Targets 100 districts with low farm productivity, low cropping intensity and low farm credit, to raise yields and credit flow.",
+   "benefits": [
+    "District-focused convergence of existing agriculture schemes",
+    "Better credit, storage and irrigation in selected districts"
+   ],
+   "eligibility": [
+    "Farmers in the selected districts"
+   ],
+   "documents": [
+    "aadhaar",
+    "land",
+    "bank"
+   ],
+   "apply": [
+    "Contact your district agriculture office / Krishi Vigyan Kendra"
+   ],
+   "link": "https://agriwelfare.gov.in",
+   "helpline": "155261"
+  }
+ ]
+}
